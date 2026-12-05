@@ -5,7 +5,7 @@
 **College:** B.M.S. College of Engineering, Bangalore
 **Department:** AIML
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/puneetathareja/Deep_Learning_1BF24AI138_PuneetaThareja/blob/main/PROGRAM_2/program2.ipynb)
+[![Open In Colab](https://colab.research.google.com/drive/1UErgKD937bar-WL-6X2J5Uoc8yxC1nf2?usp=sharing)
 
 ---
 
