@@ -1,0 +1,6 @@
+Config,TrainAcc,ValAcc,Gap,TestAcc
+Baseline (overfits),0.999,0.842,0.157,0.837
+Dropout 0.3,0.981,0.845,0.136,0.8295
+L2 (1e-4),0.9887,0.824,0.1647,0.826
+Augmentation,0.8917,0.82,0.0717,0.812
+All combined,0.8603,0.829,0.0313,0.8185
