@@ -32,8 +32,9 @@ then click **Runtime → Run all**.
 ```
 Lab01-gradient-descent/
 ├── README.md
-├── notebook.ipynb
-└── screenshots/      (Colab output screenshots)
+├── code.ipynb
+├── screenshots/      (Colab output screenshots)
+├── results/
 ```
 
 ---
