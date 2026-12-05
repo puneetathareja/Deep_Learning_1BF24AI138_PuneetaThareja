@@ -5,8 +5,7 @@
 **College:** B.M.S. College of Engineering, Bangalore
 **Department:** AIML
 
-[![Open In Colab](https://colab.research.google.com/drive/1UErgKD937bar-WL-6X2J5Uoc8yxC1nf2?usp=sharing)
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1UErgKD937bar-WL-6X2J5Uoc8yxC1nf2?usp=sharing)
 ---
 
 ## 1. Aim
