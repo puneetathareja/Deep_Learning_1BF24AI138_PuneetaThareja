@@ -1,0 +1,6 @@
+Config,Params,ValAcc,TestAcc,Time_s
+"k=3, same, MaxPool (baseline)",620810,0.801,0.7913,23
+"k=5, same, MaxPool",786186,0.8044,0.7992,43
+"k=7, same, MaxPool",1034250,0.7902,0.7914,52
+"k=3, valid (no pad), MaxPool",227594,0.7798,0.7829,14
+"k=3, same, stride-2 conv",620810,0.756,0.7488,10
