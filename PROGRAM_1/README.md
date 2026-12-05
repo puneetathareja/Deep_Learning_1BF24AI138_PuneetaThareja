@@ -42,7 +42,7 @@ Lab01-gradient-descent/
 Trained on 1000 images for 20 epochs with a 128-unit MLP.
 
 **Output screenshot:**
-![Part A output](screenshots/A.png)
+![Part A output](screenshots/A.PNG)
 
 | Method | Final train loss | Val acc | Time |
 |---|---|---|---|
@@ -61,7 +61,7 @@ Trained on 1000 images for 20 epochs with a 128-unit MLP.
 Optimizers: SGD, Momentum, Nesterov, Adagrad, RMSprop, Adam. Schedules: Constant, StepLR, Cosine (30 epochs).
 
 **Output screenshot:**
-![Part B output](screenshots/B.png)
+![Part B output](screenshots/B.PNG)
 
 Test accuracy (%):
 
@@ -85,7 +85,7 @@ Test accuracy (%):
 512-unit MLP trained for 60 epochs with Adam.
 
 **Output screenshot:**
-![Part C output](screenshots/C.png)
+![Part C output](screenshots/C.PNG)
 
 | Config | Train | Val | Gap | Test |
 |---|---|---|---|---|
@@ -106,7 +106,7 @@ Test accuracy (%):
 Patience = 7, up to 100 epochs.
 
 **Output screenshot:**
-![Part D output](screenshots/D.png)
+![Part D output](screenshots/D.PNG)
 
 - Best validation loss at epoch **6**; training stopped at epoch **13** (87 epochs saved).
 - Test accuracy with best weights: **80.55%**.
@@ -118,7 +118,7 @@ Patience = 7, up to 100 epochs.
 Same parameter count, seed, optimizer (Adam), epochs and batch size; only the skip connection differs.
 
 **Output screenshot:**
-![Part E output](screenshots/E.png)
+![Part E output](screenshots/E.PNG)
 
 | Model | Params | Train | Val | Test |
 |---|---|---|---|---|
