@@ -28,7 +28,7 @@ To compare SimpleRNN, LSTM and GRU on a synthetic memory task, investigate vanis
 ```
 Lab06-rnn-lstm-gru/
 ├── README.md
-├── notebook.ipynb
+├── code.ipynb
 └── results/
 ```
 
