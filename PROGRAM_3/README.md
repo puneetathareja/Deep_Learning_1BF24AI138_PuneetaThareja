@@ -119,7 +119,6 @@ Feature maps of a test image (airplane) from each stage of the plain CNN, the re
 
 ![Feature maps: plain CNN](results/D_feature_maps_plain.png)
 ![Feature maps: residual CNN](results/D_feature_maps_residual.png)
-![Feature maps: fine-tuned MobileNetV2](results/D_feature_maps_pretrained.png)
 
 ### Grad-CAM
 Grad-CAM heatmaps for one test image from each of 8 classes. Green titles are correct predictions and red titles are wrong ones.
