@@ -36,9 +36,9 @@
 
 ## 4. Repository contents
 ```
-PROGRAM_4/
+PROGRAM_5/
 ├── README.md
-├── program4.ipynb
+├── code.ipynb
 └── results/        (plots and CSV tables)
 ```
 
