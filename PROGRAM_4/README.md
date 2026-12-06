@@ -120,7 +120,6 @@ Differences between components:
 **Output:**
 ![Training curves](results/training_curves.png)
 
-*(Add your own observation here, for example how quickly each model reaches its best validation accuracy.)*
 
 ---
 
