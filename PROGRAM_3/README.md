@@ -129,8 +129,7 @@ Grad-CAM heatmaps for one test image from each of 8 classes. Green titles are co
 
 **Observations**
 - Early layers respond to low-level patterns such as edges and colour, while deeper layers give more abstract, class-related responses.
-- Grad-CAM shows which regions drive each prediction. *(Add your own observation from the figures, for example whether the fine-tuned model focuses more tightly on the object than the frozen one.)*
-
+- Grad-CAM shows which regions drive each prediction.
 ---
 
 ## 8. Conclusion
