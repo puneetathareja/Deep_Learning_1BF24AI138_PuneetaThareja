@@ -1,4 +1,4 @@
-# Program 4: RNN and Backpropagation Through Time in NumPy, Gradient Check, Hidden-State Visualization and Spoken Digit Classification
+# Program 5: RNN and Backpropagation Through Time in NumPy, Gradient Check, Hidden-State Visualization and Spoken Digit Classification
 
 **Name:** Puneeta Thareja
 **USN:** 1BF24AI138
